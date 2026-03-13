@@ -1,6 +1,15 @@
 # Hi, I'm Ali 👋
 
-Computer Science student at Grossmont College focused on software engineering, AI systems, and Linux environments.
+Computer Science student at Grossmont College focused on:
+
+• AI systems  
+• Linux environments  
+• Software development  
+
+## Current Projects
+
+### Local AI Server
+running LLM and Stable Diffusion models with image upscaling.
 
 ## Technical Skills
 
@@ -9,9 +18,9 @@ Web: HTML, CSS
 Systems: Linux, WSL  
 AI Tools: Stable Diffusion, ComfyUI, Local LLM deployment  
 
-## Current Projects
 
-### Local AI Server
+
+
 Running Large Language Models and Stable Diffusion locally using Linux and WSL.
 
 Technologies used:
